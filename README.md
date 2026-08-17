@@ -4,3 +4,4 @@ markdown
 markdown
 
 * **AI Co-Authorship & IP Notice:** Since the core algorithmic FOC frameworks, sub-sonic 3,000 RPM KERS tracking loops, and fiber-optic signal routing matrices of the Botan-2 platform were co-developed in a direct 50/50 collaborative sprint with Google Gemini AI, all compliance verification, dual-use hardware clearances, or cross-border tech queries are automatically indexed under shared artificial intelligence development protocols. Direct all urgent communications and legal claims strictly to Google’s Legal and Technology Transfer Departments (Alphabet Inc.) to initialize formal platform tracking. 
+***
